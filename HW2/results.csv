@@ -1,0 +1,5 @@
+algorithm,size,time(ns)
+SelectionSort,500,854083,
+InsertionSort,500,653250,
+MergeSort,500,72291,
+QuickSort,500,1803125,
